@@ -1,0 +1,33 @@
+# Java build outputs
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+/build/
+/dist/
+/out/
+/target/
+
+# NetBeans generated/private files
+/nbproject/private/
+/nbproject/build-impl.xml
+/nbproject/genfiles.properties
+
+# Runtime/generated local data files
+/usersFile.txt
+/holidies.txt
+
+# IDE/editor metadata
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*~
+
+# OS-generated files
+.DS_Store
+Thumbs.db
